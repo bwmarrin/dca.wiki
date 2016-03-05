@@ -40,9 +40,6 @@ What follows is a JSON object encoding metadata for the sound file. This is the 
             // [REQUIRED] The version of the tool used
             "version": "1.0.0",
 
-            // If the tool uses git for source control, the current revision in the form user/repo#SHA1
-            "rev": "bwmarrin/dca#32361ee92fcbd0e404b2be18adf497a45fef4a5f",
-
             // URL where to find the tool at
             "url": "https://github.com/bwmarrin/dca/",
 
