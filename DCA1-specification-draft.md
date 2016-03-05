@@ -112,6 +112,10 @@ What follows is a JSON object encoding metadata for the sound file. This is the 
         // [REQUIRED] The resulting number of audio channels.
         "channels": 2
     }
+
+    // [REQUIRED] A field to put other arbitrary data into. It can be assumed
+    // that it always exists, but may be empty. DCA will never use this field internally.
+    "extra": {}
 }
 ```
 
