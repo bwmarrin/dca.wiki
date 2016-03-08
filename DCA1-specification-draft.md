@@ -106,7 +106,7 @@ What follows is a JSON object encoding metadata for the sound file. This is the 
         // [REQUIRED] The resulting audio bitrate in bits per second, or null if the default has not been changed.
         "abr": 64000,
 
-        // [REQUIRED] The opus variable bitrate setting (0-9) or null if the default has not been changed.
+        // [REQUIRED] The opus variable bitrate setting (0-1) or null if the default has not been changed.
         "vbr": null,
 
         // [REQUIRED] The resulting number of audio channels.
