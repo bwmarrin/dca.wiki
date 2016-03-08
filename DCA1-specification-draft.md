@@ -8,7 +8,7 @@ The recommended file extension for DCA1 files, and all other DCA file formats in
 
 ## Magic bytes
 
-All `DCA1` files will have the four magic bytes (hexadecimal) `44 43 41 31`, ASCII `DCA1`, at the very beginning. It can be assumed that all future DCA file formats, but not `DCA0`, have the bytes `DCA` and another byte that can be anything at the beginning.
+All `DCA1` files will have the four magic bytes (hexadecimal) `44 43 41 31`, ASCII `DCA1`, at the very beginning. It can be assumed that all future DCA file formats, but not `DCA0`, have the bytes `DCA` and another byte that can be any ASCII character at the beginning.
 
 ## Metadata
 
