@@ -48,6 +48,28 @@ What follows is a JSON object encoding metadata for the sound file. This is the 
         }
     },
 
+    // [REQUIRED] Information about the parameters the audio packets are encoded with
+    "opus": {
+
+        // [REQUIRED] The opus mode, also called application - "voip", "music", or "lowdelay"
+        "mode": "voip",
+
+        // [REQUIRED] The sample rate in Hz.
+        "sample_rate": 48000,
+
+        // [REQUIRED] The frame size in bytes.
+        "frame_size": 960,
+
+        // [REQUIRED] The resulting audio bitrate in bits per second, or null if the default has not been changed.
+        "abr": 64000,
+
+        // [REQUIRED] The opus variable bitrate setting (0-1) or null if the default has not been changed.
+        "vbr": null,
+
+        // [REQUIRED] The resulting number of audio channels.
+        "channels": 2
+    },
+
     // Information about the audio track. 
     // This attribute is optional but it is highly recommended to add whenever possible.
     "info": {
@@ -90,28 +112,6 @@ What follows is a JSON object encoding metadata for the sound file. This is the 
         // Do not put a file path in here, it should be reserved for remote URLs only.
         "url": "https://www.dropbox.com/s/bwc73zb44o3tj3m/Out%20of%20Control.mp3?dl=0"
     },
-
-    // [REQUIRED] Information about the parameters the audio packets are encoded with
-    "opus": {
-
-        // [REQUIRED] The opus mode, also called application - "voip", "music", or "lowdelay"
-        "mode": "voip",
-
-        // [REQUIRED] The sample rate in Hz.
-        "sample_rate": 48000,
-
-        // [REQUIRED] The frame size in bytes.
-        "frame_size": 960,
-
-        // [REQUIRED] The resulting audio bitrate in bits per second, or null if the default has not been changed.
-        "abr": 64000,
-
-        // [REQUIRED] The opus variable bitrate setting (0-1) or null if the default has not been changed.
-        "vbr": null,
-
-        // [REQUIRED] The resulting number of audio channels.
-        "channels": 2
-    }
 
     // [REQUIRED] A field to put other arbitrary data into. It can be assumed
     // that it always exists, but may be empty. DCA will never use this field internally.
