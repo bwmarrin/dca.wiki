@@ -1,6 +1,6 @@
-# `DCA1` specification draft
+# `DCA1` specification
 
-This is a first draft of the `DCA1` file format specification. The current state, as of writing, of the DCA file format, is called `DCA0` or metadata-less DCA. In general, the most recent state of the DCA file format can be simply called `DCA`.
+This is the specification of the `DCA1` file format. The DCA file format that was used prior to `DCA1` is called metadata-less DCA or simply `DCA0`.
 
 ## General information
 
