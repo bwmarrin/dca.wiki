@@ -1,5 +1,3 @@
-# `DCA0` specification
-
 This is the specification of the `DCA0` file format. 
 
 ## General information
