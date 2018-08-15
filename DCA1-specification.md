@@ -137,6 +137,6 @@ The header specifies how many bytes of opus encoded data can follow. It is encod
 
 ### Opus encoded data
 
-The most important part of a `DCA1` file, the audio data, is represented as individual Opus frames encoded using the settings provided in the `opus` section of the metadata. It is designed to be able to be sent to Discord directly, without having to do further processing (other than adding the header and encrypting it if necessary).
+The most important part of a `DCA1` file, the audio data, is represented as individual Opus frames encoded using the settings provided in the `opus` section of the metadata. It is designed to be able to be sent to Discord directly, without having to do further processing (other than adding the header and encrypting it is necessary).
 
 No further assumptions can be made about this data other than it being a valid Opus frame.
